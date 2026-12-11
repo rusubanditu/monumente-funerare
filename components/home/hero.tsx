@@ -88,7 +88,7 @@ export function Hero() {
                 data-cta="facebook"
               >
                 <FacebookIcon className="size-5" />
-                <span>Vedeți-ne pe Facebook</span>
+                <span>Urmărește pagina de Facebook</span>
               </a>
             </div>
           </div>
