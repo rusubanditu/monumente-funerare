@@ -246,7 +246,6 @@ export const photos: Photo[] = [
   item("cruci", "cruce-granit-multicolor-cruce-decupata-11", "Cruce decupată, granit multicolor", "Stelă din granit multicolor cu cruce decupată", "Granit multicolor cu vene roșiatice, cruce decupată în piatră și contur în formă de flacără."),
   item("cruci", "cruce-granit-maro-cruce-disc-flori-12", "Cruce cu medalion și flori, granit maro", "Stelă din granit maro cu cruce, disc și flori sculptate", "Granit gri-maro cu cruce, medalion central și flori sculptate."),
   item("cruci", "cruce-granit-rosu-multicolor-cruce-flacara-13", "Cruce „flacără”, granit roșu", "Stelă din granit roșu multicolor cu cruce și formă de flacără", "Granit roșu multicolor cu cruce în relief și contur în formă de flacără.", "45% 50%"),
-  item("cruci", "cruce-marmura-alba-cruce-14", "Cruce din marmură albă", "Stelă din marmură albă cu cruce", "Stelă din marmură albă cu cruce separată și placă pentru inscripție."),
   item("cruci", "cruce-granit-bej-roz-val-15", "Stelă ondulată, granit bej-roz", "Stelă din granit bej-roz cu formă ondulată", "Stelă din granit bej-roz cu formă ondulată și pliuri sculptate la bază, fără cruce."),
   item("cruci", "cruce-granit-gri-cruce-val-16", "Cruce înaltă cu val, granit gri", "Stelă din granit gri cu cruce înaltă și val sculptat", "Granit gri cu cruce înaltă și val sculptat în relief."),
 

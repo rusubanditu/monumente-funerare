@@ -375,19 +375,6 @@
     "color": "#686858",
     "placeholder": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2016%2021'%3E%3Cfilter%20id%3D'b'%20color-interpolation-filters%3D'sRGB'%3E%3CfeGaussianBlur%20stdDeviation%3D'1'%2F%3E%3CfeComponentTransfer%3E%3CfeFuncA%20type%3D'discrete'%20tableValues%3D'1%201'%2F%3E%3C%2FfeComponentTransfer%3E%3C%2Ffilter%3E%3Cimage%20filter%3D'url(%23b)'%20x%3D'0'%20y%3D'0'%20width%3D'100%25'%20height%3D'100%25'%20preserveAspectRatio%3D'none'%20href%3D'data%3Aimage%2Fwebp%3Bbase64%2CUklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoQABUAPu1iqU2ppaQiMAgBMB2JYwC%2FOBdXyZdwFfSS3k%2BdgAD5sym8rfgPQGruDzV7QgM1I9HmDUs0tBRMa9sycBpvb2XGMN%2BOU3vs2aLjYtO%2FDcJyTPiI0hjMVFvZxXOJ%2B6LJhQH6AEamdTHkkpQCAAA%3D'%2F%3E%3C%2Fsvg%3E\")"
   },
-  "cruci/cruce-marmura-alba-cruce-14": {
-    "w": 1536,
-    "h": 2048,
-    "widths": [
-      480,
-      640,
-      800,
-      1200,
-      1536
-    ],
-    "color": "#a8a898",
-    "placeholder": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2016%2021'%3E%3Cfilter%20id%3D'b'%20color-interpolation-filters%3D'sRGB'%3E%3CfeGaussianBlur%20stdDeviation%3D'1'%2F%3E%3CfeComponentTransfer%3E%3CfeFuncA%20type%3D'discrete'%20tableValues%3D'1%201'%2F%3E%3C%2FfeComponentTransfer%3E%3C%2Ffilter%3E%3Cimage%20filter%3D'url(%23b)'%20x%3D'0'%20y%3D'0'%20width%3D'100%25'%20height%3D'100%25'%20preserveAspectRatio%3D'none'%20href%3D'data%3Aimage%2Fwebp%3Bbase64%2CUklGRoQAAABXRUJQVlA4IHgAAAAwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JYwCw7B4H8UViUUNwFrxI3WAA%2FiG3f55uETaVgf2YfZoqUQleuKP5e29Ptz7XKO%2BGYi%2BK5sSyIkyWMeFypjmBwbsltUMRK2ODRRfz0m8MGvntP%2FqphQjK0i%2BNmJLsAAA%3D'%2F%3E%3C%2Fsvg%3E\")"
-  },
   "inainte-dupa/renovare-01-in-lucru-fundatie-cofraj-cu-trepte-casa-acoperis-rosu": {
     "w": 1500,
     "h": 2000,
@@ -1938,13 +1925,16 @@
     "placeholder": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2016%2012'%3E%3Cfilter%20id%3D'b'%20color-interpolation-filters%3D'sRGB'%3E%3CfeGaussianBlur%20stdDeviation%3D'1'%2F%3E%3CfeComponentTransfer%3E%3CfeFuncA%20type%3D'discrete'%20tableValues%3D'1%201'%2F%3E%3C%2FfeComponentTransfer%3E%3C%2Ffilter%3E%3Cimage%20filter%3D'url(%23b)'%20x%3D'0'%20y%3D'0'%20width%3D'100%25'%20height%3D'100%25'%20preserveAspectRatio%3D'none'%20href%3D'data%3Aimage%2Fwebp%3Bbase64%2CUklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAwAA4BaJZQAAxZdwut70gAA%2Fppetgfg8ENnyMESb4s3gY0ax2kSJju1AdDHLzirU2WL0MUglT8cDoUY%2BFllfQpjqY3NThM8C8AIAAA%3D'%2F%3E%3C%2Fsvg%3E\")"
   },
   "showroom/showroom-monumente-onisa-recea": {
-    "w": 612,
-    "h": 360,
+    "w": 1449,
+    "h": 1086,
     "widths": [
       480,
-      612
+      640,
+      800,
+      1200,
+      1449
     ],
-    "color": "#483838",
-    "placeholder": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2016%209'%3E%3Cfilter%20id%3D'b'%20color-interpolation-filters%3D'sRGB'%3E%3CfeGaussianBlur%20stdDeviation%3D'1'%2F%3E%3CfeComponentTransfer%3E%3CfeFuncA%20type%3D'discrete'%20tableValues%3D'1%201'%2F%3E%3C%2FfeComponentTransfer%3E%3C%2Ffilter%3E%3Cimage%20filter%3D'url(%23b)'%20x%3D'0'%20y%3D'0'%20width%3D'100%25'%20height%3D'100%25'%20preserveAspectRatio%3D'none'%20href%3D'data%3Aimage%2Fwebp%3Bbase64%2CUklGRkwAAABXRUJQVlA4IEAAAACwAQCdASoQAAkAA4BaJQBOgCHUp97wAPY%2BQBzKqeWLJMcK7mt2VRlYqyij1rwEK7qXdsRXxScdDzlbxHLK0AAA'%2F%3E%3C%2Fsvg%3E\")"
+    "color": "#c8b8a8",
+    "placeholder": "url(\"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2016%2012'%3E%3Cfilter%20id%3D'b'%20color-interpolation-filters%3D'sRGB'%3E%3CfeGaussianBlur%20stdDeviation%3D'1'%2F%3E%3CfeComponentTransfer%3E%3CfeFuncA%20type%3D'discrete'%20tableValues%3D'1%201'%2F%3E%3C%2FfeComponentTransfer%3E%3C%2Ffilter%3E%3Cimage%20filter%3D'url(%23b)'%20x%3D'0'%20y%3D'0'%20width%3D'100%25'%20height%3D'100%25'%20preserveAspectRatio%3D'none'%20href%3D'data%3Aimage%2Fwebp%3Bbase64%2CUklGRnoAAABXRUJQVlA4IG4AAACQAgCdASoQAAwAA4BaJagCdEf%2Fi2E%2B2T1K71FQAAD%2BiGd0e0QO2%2FSm7j5Z027sLSAY7G9rE1LvtAe2kgFbt9yqS%2Bt9WSZOD7dtrl3ggmTKEo8Rp4GvZOlBi5Cz1aVJW4yZVAMu7o%2F4LPiDDmgAAA%3D%3D'%2F%3E%3C%2Fsvg%3E\")"
   }
 }
